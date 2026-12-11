@@ -85,13 +85,13 @@ export function Navbar() {
       { href: "/", label: "Home", icon: FiHome, match: (p: string) => p === "/" },
       {
         href: "/products",
-        label: "Products",
+        label: "Our honey",
         icon: FiBox,
         match: (p: string) => p.startsWith("/products"),
       },
       {
         href: "/about",
-        label: "About",
+        label: "Our story",
         icon: undefined,
         match: (p: string) => p.startsWith("/about"),
       },
@@ -110,8 +110,8 @@ export function Navbar() {
       "group relative inline-flex items-center gap-2 rounded-full px-3 py-2.5 text-sm font-medium transition-all",
       "w-full justify-start xl:w-auto xl:justify-center",
       active
-        ? "bg-slate-900 text-white shadow-sm"
-        : "text-slate-700 hover:bg-slate-100 hover:text-slate-900",
+        ? "bg-amber-700 text-white shadow-sm"
+        : "text-slate-700 hover:bg-amber-50 hover:text-amber-900",
     ].join(" ");
 
   const pillButton =
@@ -224,6 +224,7 @@ export function Navbar() {
 
         {/* Right */}
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <Link href="/products" className="honey-nav-cta hidden 2xl:inline-flex">Buy Honey</Link>
           {/* ✅ MOBILE + DESKTOP: Cart always visible */}
           <Link href="/cart" aria-label="Shopping cart" className={pillButton + " relative max-sm:w-11 max-sm:px-0"}>
             <FiShoppingCart className="h-4 w-4" />

@@ -90,7 +90,7 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="relative min-h-[calc(100dvh-12rem)] overflow-hidden rounded-2xl sm:rounded-3xl bg-slate-950 text-slate-50">
+    <div className="honey-auth-shell relative min-h-[calc(100dvh-12rem)] overflow-hidden rounded-2xl sm:rounded-3xl bg-slate-950 text-slate-50">
       {/* Premium background */}
       <div className="pointer-events-none absolute inset-0">
         <motion.div

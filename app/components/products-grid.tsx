@@ -346,7 +346,7 @@ export function ProductsGrid({
                   delay: index * 0.03,
                   ease: "easeOut",
                 }}
-                className="group flex flex-col overflow-hidden rounded-2xl border bg-white shadow-sm transition-shadow hover:shadow-md"
+                className="honey-product-card group flex flex-col overflow-hidden rounded-2xl border bg-white shadow-sm transition-shadow hover:shadow-md"
               >
                 {/* Product image */}
                 <Link href={`/products/${product.id}`} className="block">
