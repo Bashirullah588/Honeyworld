@@ -5,9 +5,8 @@ import Link from "next/link";
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { FaTiktok } from "react-icons/fa6";
 
-// ✅ Ecommerce Store contact (Pakistan)
-const DISPLAY_PHONE = storeConfig.phone;
-const WHATSAPP_NUMBER = storeConfig.whatsapp; // demo phone in international format (no +)
+// ✅ NATURAL HONEY contact (Pakistan)
+const WHATSAPP_NUMBER = storeConfig.whatsapp;
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
 
 const EMAIL = storeConfig.email;
@@ -34,10 +33,10 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-3">
             <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              Ecommerce <span className="text-slate-500">Store</span>
+              NATURAL <span className="text-amber-600">HONEY</span>
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
-              Premium essentials with simple shopping — trusted orders, clear communication,
+              Pure, carefully selected honey — trusted orders, clear communication,
               and fast support across Pakistan.
             </p>
 
@@ -132,25 +131,19 @@ export function Footer() {
             <div className="col-span-2 min-w-0 space-y-2 break-words sm:col-span-1">
               <p className="font-semibold text-slate-900">Support</p>
               <ul className="space-y-1">
-                <li>
-  <Link
-    href="/policies"
-    className="text-slate-600 hover:text-slate-900 transition-colors"
-  >
-    Return & Exchange Policy
-  </Link>
-</li>
-
-                <li>
-                  <a
-                    href={WHATSAPP_LINK}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-slate-600 hover:text-emerald-700 transition-colors"
-                  >
-                    WhatsApp: {DISPLAY_PHONE}
-                  </a>
-                </li>
+                <li className="text-slate-600">Return & Exchange Policy: N/A</li>
+                {storeConfig.whatsappContacts.map((contact) => (
+                  <li key={contact.number}>
+                    <a
+                      href={`https://wa.me/${contact.number}`}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-slate-600 hover:text-emerald-700 transition-colors"
+                    >
+                      WhatsApp: {contact.display}
+                    </a>
+                  </li>
+                ))}
                 <li>
                   <a href={EMAIL_LINK} className="text-slate-600 hover:text-slate-900 transition-colors">
                     Email: {EMAIL}
@@ -165,7 +158,7 @@ export function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-slate-200/70 bg-white/50">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
-          <p>© {new Date().getFullYear()} Ecommerce Store. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} NATURAL HONEY. All rights reserved.</p>
           <p className="text-center">
             Built by{" "}
             <a

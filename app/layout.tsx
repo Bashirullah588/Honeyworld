@@ -9,45 +9,45 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Ecommerce Store",
-    template: "%s • Ecommerce Store",
+    default: "NATURAL HONEY",
+    template: "%s • NATURAL HONEY",
   },
-  description: "Ecommerce Store — premium essentials, simple shopping.",
-  applicationName: "Ecommerce Store",
+  description: "NATURAL HONEY — pure, natural honey delivered with care.",
+  applicationName: "NATURAL HONEY",
   keywords: [
-    "Ecommerce Store",
-    "Ecommerce Store",
-    "Bags",
-    "Backpacks",
-    "Wallets",
-    "Ecommerce",
+    "NATURAL HONEY",
+    "Natural Honey",
+    "Pure Honey",
+    "Raw Honey",
+    "Honey Products",
+    "Honey",
     "Pakistan",
     "Online Store",
   ],
   metadataBase: siteUrl(process.env.NEXT_PUBLIC_SITE_URL), // change to your real domain later
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
+    icon: "/honey-profile.png",
+    shortcut: "/honey-profile.png",
     apple: "/apple-touch-icon.png", // optional (add in /public if you want)
   },
   openGraph: {
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "NATURAL HONEY",
+    description: "Pure, natural honey delivered with care.",
     type: "website",
-    siteName: "Ecommerce Store",
+    siteName: "NATURAL HONEY",
     images: [
       {
         url: "/og.png", // optional (add in /public if you want)
         width: 1200,
         height: 630,
-        alt: "Ecommerce Store",
+        alt: "NATURAL HONEY",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "NATURAL HONEY",
+    description: "Pure, natural honey delivered with care.",
     images: ["/og.png"], // optional
   },
 };

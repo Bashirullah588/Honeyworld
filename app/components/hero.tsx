@@ -1,12 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FaBoxOpen, FaMoneyBillWave, FaUndoAlt } from "react-icons/fa";
-import { HiOutlineShoppingBag } from "react-icons/hi2";
+import { FaBoxOpen, FaHeadset, FaLeaf, FaMoneyBillWave } from "react-icons/fa";
 
 const benefits = [
   { title: "Cash on Delivery", description: "Pay at your doorstep. Simple and trusted for first-time buyers.", icon: FaMoneyBillWave },
-  { title: "EasyPaisa", description: "Upload your payment screenshot at checkout for verification.", icon: FaMoneyBillWave },
-  { title: "Returns support", description: "Straightforward communication for exchanges and returns.", icon: FaUndoAlt },
+  { title: "EasyPaisa", description: "Send payment to 03475878289, then upload your screenshot at checkout for verification.", icon: FaMoneyBillWave },
+  { title: "Customer support", description: "Contact us at 03482998307 or 03322990401 for product and order help.", icon: FaHeadset },
 ];
 
 export function Hero() {
@@ -15,16 +14,16 @@ export function Hero() {
       <div className="store-hero-grid grid items-center gap-7 p-5 sm:gap-10 sm:p-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:p-12">
         <div className="store-hero-copy min-w-0 text-center lg:text-left">
           <p className="store-hero-badge inline-flex max-w-full items-center gap-2 rounded-2xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold leading-relaxed text-slate-600">
-            <HiOutlineShoppingBag className="h-4 w-4 shrink-0 text-emerald-700" />
+            <FaLeaf className="h-4 w-4 shrink-0 text-emerald-700" />
             <span>COD & EasyPaisa · Across Pakistan</span>
           </p>
           <h1 className="store-hero-title mx-auto mt-5 max-w-2xl text-3xl font-extrabold leading-[1.12] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl xl:text-6xl">
-            Premium bags that match your <span className="text-emerald-700">daily style.</span>
+            Pure honey, straight from <span className="text-emerald-700">nature’s finest blooms.</span>
           </h1>
           <p className="store-hero-description mx-auto mt-5 max-w-lg text-sm leading-7 text-slate-600 sm:text-base lg:mx-0">
-            <span className="store-hero-description-full">Ecommerce Store brings clean designs, trusted delivery, and simple checkout.
+            <span className="store-hero-description-full">NATURAL HONEY brings you carefully selected honey, trusted delivery, and simple checkout.
             Shop confidently with Cash on Delivery or EasyPaisa upload verification.</span>
-            <span className="store-hero-description-compact">Clean designs, trusted delivery, and easy checkout across Pakistan.</span>
+            <span className="store-hero-description-compact">Carefully selected honey, trusted delivery, and easy checkout across Pakistan.</span>
           </p>
           <div className="store-hero-actions mt-6 flex flex-col justify-center gap-3 min-[400px]:flex-row lg:justify-start">
             <Link href="/products" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-700">
@@ -33,9 +32,16 @@ export function Hero() {
             <a href="#how-it-works" className="inline-flex min-h-12 items-center justify-center rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50">How it works</a>
           </div>
         </div>
-        <div className="store-hero-image mx-auto w-full max-w-[280px] sm:max-w-sm lg:max-w-md">
-          <div className="store-hero-image-frame relative aspect-[4/3] overflow-hidden rounded-2xl border border-white bg-white/70 shadow-sm sm:aspect-square sm:rounded-3xl">
-            <Image src="/hero-bag.png" alt="Handbag styled with an everyday outfit" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-4 sm:p-6" />
+        <div className="store-hero-image mx-auto w-full max-w-[480px]">
+          <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-white shadow-lg sm:rounded-3xl">
+            <Image
+              src="/honey-hero.jpg"
+              alt="Honeycomb, honey dipper, and a jar of honey"
+              fill
+              priority
+              sizes="(min-width: 1024px) 40vw, (min-width: 640px) 80vw, 100vw"
+              className="object-cover"
+            />
           </div>
         </div>
       </div>

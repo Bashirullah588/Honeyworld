@@ -22,11 +22,11 @@ export const dynamic = "force-dynamic";
 const EASE_OUT: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 
-// ✅ Ecommerce Store brand config (edit if needed)
+// ✅ NATURAL HONEY brand config (edit if needed)
 const BRAND = {
-  name: "Ecommerce Store",
-  tagline: "Bags & lifestyle store",
-  logoSrc: "/store-logo.svg", // ✅ place in /public
+  name: "NATURAL HONEY",
+  tagline: "Pure honey • Naturally sweet",
+  logoSrc: "/honey-profile.png",
 };
 
 export default function RegisterPage() {
@@ -120,7 +120,7 @@ export default function RegisterPage() {
 
       <div className="store-auth-content relative flex min-h-[calc(100dvh-12rem)] items-center justify-center px-4 py-8 sm:px-8 sm:py-12">
         <div className="w-full max-w-5xl grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] items-center">
-          {/* Left side – Ecommerce Store brand block */}
+          {/* Left side – NATURAL HONEY brand block */}
           <motion.div
             initial={{ opacity: 0, x: -18 }}
             animate={{ opacity: 1, x: 0 }}
@@ -159,8 +159,8 @@ export default function RegisterPage() {
               </h1>
 
               <p className="mt-3 text-sm text-slate-300 max-w-md">
-                A clean shopping experience — easy checkout, quick support, and
-                premium bag collections.
+                A clean honey shopping experience — easy checkout, quick support, and
+                carefully selected honey products.
               </p>
 
               <div className="mt-6 space-y-3 text-sm text-slate-300">

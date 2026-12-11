@@ -3,13 +3,20 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Return & Exchange Policy | Ecommerce Store",
+  title: "Return & Exchange Policy | NATURAL HONEY",
   description:
-    "Read Ecommerce Store return, exchange, refund, shipping, and inspection policy before placing your order.",
+    "NATURAL HONEY has no return or exchange policy listed at this time.",
 };
 
-import PolicyPageClient from "./policy-client";
-
 export default function PoliciesPage() {
-  return <PolicyPageClient />;
+  return (
+    <section className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <h1 className="text-2xl font-extrabold tracking-tight text-slate-900">
+        Return &amp; Exchange Policy
+      </h1>
+      <p className="mt-3 text-sm leading-6 text-slate-600">
+        N/A. For questions about an order, contact us by WhatsApp or email.
+      </p>
+    </section>
+  );
 }
