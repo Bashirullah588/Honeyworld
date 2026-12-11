@@ -15,7 +15,7 @@ export function Hero() {
         <div className="store-hero-copy min-w-0 text-center lg:text-left">
           <p className="store-hero-badge inline-flex max-w-full items-center gap-2 rounded-2xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold leading-relaxed text-slate-600">
             <FaLeaf className="h-4 w-4 shrink-0 text-emerald-700" />
-            <span>100% pure & natural honey</span>
+            <span>100% pure honey &amp; premium dry fruits</span>
           </p>
           <h1 className="store-hero-title mx-auto mt-5 max-w-2xl text-3xl font-extrabold leading-[1.12] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl xl:text-6xl">
             Pure honey &amp; dry fruits, <span className="text-emerald-700">straight from nature.</span>
