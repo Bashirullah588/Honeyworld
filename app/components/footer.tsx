@@ -33,7 +33,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-3">
             <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              NATURAL <span className="text-amber-600">HONEY</span>
+              NATURAL HONEY <span className="text-amber-600">AND DRY FRUITS</span>
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
               Pure, carefully selected honey — trusted orders, clear communication,
