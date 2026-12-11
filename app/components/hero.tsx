@@ -18,7 +18,7 @@ export function Hero() {
             <span>100% pure & natural honey</span>
           </p>
           <h1 className="store-hero-title mx-auto mt-5 max-w-2xl text-3xl font-extrabold leading-[1.12] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl xl:text-6xl">
-            Pure honey, straight from <span className="text-emerald-700">nature’s finest blooms.</span>
+            Pure honey &amp; dry fruits, <span className="text-emerald-700">straight from nature.</span>
           </h1>
           <p className="store-hero-description mx-auto mt-5 max-w-lg text-sm leading-7 text-slate-600 sm:text-base lg:mx-0">
             <span className="store-hero-description-full">NATURAL HONEY AND DRY FRUITS brings you carefully selected honey and dry fruits, trusted delivery, and simple checkout.
