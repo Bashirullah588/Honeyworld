@@ -35,7 +35,7 @@ export function Hero() {
         <div className="store-hero-image mx-auto w-full max-w-[480px]">
           <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-white shadow-lg sm:rounded-3xl">
             <Image
-              src="/honey-dry-fruits.avif"
+              src="/honey-dry-fruits.jpg"
               alt="Honey served with a selection of dry fruits"
               fill
               priority
