@@ -22,9 +22,9 @@ export const dynamic = "force-dynamic";
 const EASE_OUT: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 
-// ✅ NATURAL HONEY brand config (edit if needed)
+// ✅ NATURAL HONEY AND DRY FRUITS brand config (edit if needed)
 const BRAND = {
-  name: "NATURAL HONEY",
+  name: "NATURAL HONEY AND DRY FRUITS",
   tagline: "Pure honey • Naturally sweet",
   logoSrc: "/honey-profile.png",
 };
@@ -120,7 +120,7 @@ export default function RegisterPage() {
 
       <div className="store-auth-content relative flex min-h-[calc(100dvh-12rem)] items-center justify-center px-4 py-8 sm:px-8 sm:py-12">
         <div className="w-full max-w-5xl grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] items-center">
-          {/* Left side – NATURAL HONEY brand block */}
+          {/* Left side – NATURAL HONEY AND DRY FRUITS brand block */}
           <motion.div
             initial={{ opacity: 0, x: -18 }}
             animate={{ opacity: 1, x: 0 }}
@@ -368,3 +368,4 @@ export default function RegisterPage() {
     </div>
   );
 }
+

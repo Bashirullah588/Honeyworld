@@ -96,14 +96,14 @@ function LoginPageInner() {
                 <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
                   <Image
                     src="/honey-profile.png"
-                    alt="NATURAL HONEY"
+                    alt="NATURAL HONEY AND DRY FRUITS"
                     fill
                     className="object-contain p-2"
                     priority
                   />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-white">NATURAL HONEY</p>
+                  <p className="text-sm font-semibold text-white">NATURAL HONEY AND DRY FRUITS</p>
                   <p className="text-xs text-slate-300">Pure honey • Naturally sweet</p>
                 </div>
               </div>
@@ -182,14 +182,14 @@ function LoginPageInner() {
                   <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-slate-200 bg-white">
                     <Image
                       src="/honey-profile.png"
-                      alt="NATURAL HONEY"
+                      alt="NATURAL HONEY AND DRY FRUITS"
                       fill
                       className="object-contain p-2"
                       priority
                     />
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-slate-900">NATURAL HONEY</p>
+                    <p className="text-sm font-semibold text-slate-900">NATURAL HONEY AND DRY FRUITS</p>
                     <p className="text-xs text-slate-500">Log in</p>
                   </div>
                 </div>
@@ -276,7 +276,7 @@ function LoginPageInner() {
               </form>
 
               <p className="mt-4 text-[11px] sm:text-xs text-center text-slate-500">
-                Logging in means you agree to receive order updates from NATURAL HONEY
+                Logging in means you agree to receive order updates from NATURAL HONEY AND DRY FRUITS
                 (no spam, only order info).
               </p>
 
@@ -310,3 +310,4 @@ export default function LoginPage() {
     </Suspense>
   );
 }
+

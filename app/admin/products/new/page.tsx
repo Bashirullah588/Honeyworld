@@ -521,7 +521,7 @@ export default function AdminNewProductPage() {
                 Add new product
               </h1>
               <p className="text-xs sm:text-sm text-slate-500">
-                Upload images to Supabase and create a product listing for NATURAL HONEY.
+                Upload images to Supabase and create a product listing for NATURAL HONEY AND DRY FRUITS.
               </p>
             </div>
           </div>
@@ -728,3 +728,4 @@ export default function AdminNewProductPage() {
     </main>
   );
 }
+

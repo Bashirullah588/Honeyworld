@@ -305,7 +305,7 @@
 //         </Link>
 //       </div>
 
-//       {/* Order summary (NATURAL HONEY glass) */}
+//       {/* Order summary (NATURAL HONEY AND DRY FRUITS glass) */}
 //       <motion.section
 //         initial={{ opacity: 0, y: 12 }}
 //         animate={{ opacity: 1, y: 0 }}
@@ -588,3 +588,4 @@ export default async function AdminOrderDetailPage({ params }: PageProps) {
 
   return <AdminOrderDetailClient order={plain} />;
 }
+

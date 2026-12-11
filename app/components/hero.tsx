@@ -21,7 +21,7 @@ export function Hero() {
             Pure honey, straight from <span className="text-emerald-700">nature’s finest blooms.</span>
           </h1>
           <p className="store-hero-description mx-auto mt-5 max-w-lg text-sm leading-7 text-slate-600 sm:text-base lg:mx-0">
-            <span className="store-hero-description-full">NATURAL HONEY brings you carefully selected honey, trusted delivery, and simple checkout.
+            <span className="store-hero-description-full">NATURAL HONEY AND DRY FRUITS brings you carefully selected honey and dry fruits, trusted delivery, and simple checkout.
             Shop confidently with Cash on Delivery or EasyPaisa upload verification.</span>
             <span className="store-hero-description-compact">Carefully selected honey, trusted delivery, and easy checkout across Pakistan.</span>
           </p>
@@ -33,10 +33,10 @@ export function Hero() {
           </div>
         </div>
         <div className="store-hero-image mx-auto w-full max-w-[480px]">
-          <div className="relative aspect-square overflow-hidden rounded-2xl border border-white shadow-lg sm:rounded-3xl">
+          <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-white shadow-lg sm:rounded-3xl">
             <Image
-              src="/honey-showcase-jar.png"
-              alt="Natural honey jar surrounded by flowers and a honey dipper"
+              src="/honey-dry-fruits.avif"
+              alt="Honey served with a selection of dry fruits"
               fill
               priority
               sizes="(min-width: 1024px) 40vw, (min-width: 640px) 70vw, 100vw"
@@ -56,3 +56,4 @@ export function Hero() {
     </section>
   );
 }
+

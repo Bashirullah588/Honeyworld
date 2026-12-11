@@ -74,14 +74,14 @@ export default function AboutPage() {
               variants={cardVariant}
               className="mb-3 text-3xl font-extrabold tracking-tight text-slate-900"
             >
-              About <span className="text-slate-900">NATURAL HONEY</span>
+              About <span className="text-slate-900">NATURAL HONEY AND DRY FRUITS</span>
             </motion.h1>
 
             <motion.p
               variants={cardVariant}
               className="max-w-2xl text-sm text-slate-600 sm:text-base"
             >
-              NATURAL HONEY brings carefully selected honey from nature to your
+              NATURAL HONEY AND DRY FRUITS brings carefully selected honey from nature to your
               home. We keep it simple: quality you can trust, careful packing,
               reliable delivery, and clear support.
             </motion.p>
@@ -192,7 +192,7 @@ export default function AboutPage() {
                         Natural honey
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
-                        NATURAL HONEY
+                        NATURAL HONEY AND DRY FRUITS
                       </span>
                     </div>
                   </motion.div>
@@ -279,7 +279,7 @@ export default function AboutPage() {
             variants={cardVariant}
             className="text-xl font-extrabold tracking-tight text-slate-900"
           >
-            What you can expect from NATURAL HONEY
+            What you can expect from NATURAL HONEY AND DRY FRUITS
           </motion.h2>
 
           <div className="mt-3 grid gap-4 text-sm text-slate-700 md:grid-cols-2">
@@ -316,7 +316,7 @@ export default function AboutPage() {
             variants={cardVariant}
             className="pt-2 text-sm text-slate-600"
           >
-            NATURAL HONEY has a simple goal: bring quality honey to your table
+            NATURAL HONEY AND DRY FRUITS has a simple goal: bring quality honey to your table
             with a smooth, trustworthy shopping experience.
           </motion.p>
 
@@ -334,3 +334,4 @@ export default function AboutPage() {
     </main>
   );
 }
+

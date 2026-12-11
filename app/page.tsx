@@ -54,7 +54,7 @@ export default async function HomePage() {
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p className="text-xs font-semibold uppercase text-emerald-700">
-              How NATURAL HONEY works
+              How NATURAL HONEY AND DRY FRUITS works
             </p>
             <h2 className="text-lg sm:text-xl font-bold text-slate-900">
               Simple 3-step shopping experience
@@ -226,3 +226,4 @@ export default async function HomePage() {
     </main>
   );
 }
+

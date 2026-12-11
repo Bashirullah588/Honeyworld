@@ -186,7 +186,7 @@ export function Navbar() {
           <div className="relative h-9 w-9 shrink-0 sm:h-11 sm:w-11">
             <Image
               src="/honey-profile.png"
-              alt="NATURAL HONEY logo"
+              alt="NATURAL HONEY AND DRY FRUITS logo"
               fill
               className="object-contain transition-transform duration-300 group-hover:scale-105"
               priority
@@ -196,8 +196,8 @@ export function Navbar() {
             <p className="text-sm sm:text-lg font-extrabold tracking-tight">
               NATURAL <span className="text-amber-600">HONEY</span>
             </p>
-            <p className="store-tagline hidden text-xs text-slate-500 md:block">
-              Pure honey • Naturally sweet
+            <p className="store-tagline block text-[9px] font-semibold uppercase tracking-wide text-slate-500 sm:text-[10px]">
+              AND DRY FRUITS
             </p>
           </div>
         </Link>
@@ -351,7 +351,7 @@ export function Navbar() {
                   <FiUser className="h-3 w-3" /> {user?.name ?? "Account"}
                 </span>
               ) : (
-                "Welcome to NATURAL HONEY"
+                "Welcome to NATURAL HONEY AND DRY FRUITS"
               )}
             </p>
           </div>
@@ -371,3 +371,4 @@ function CartBadge({ count }: { count: number }) {
       </span>
     );
 }
+

@@ -9,17 +9,18 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "NATURAL HONEY",
-    template: "%s • NATURAL HONEY",
+    default: "NATURAL HONEY AND DRY FRUITS",
+    template: "%s • NATURAL HONEY AND DRY FRUITS",
   },
-  description: "NATURAL HONEY — pure, natural honey delivered with care.",
-  applicationName: "NATURAL HONEY",
+  description: "NATURAL HONEY AND DRY FRUITS — pure honey and carefully selected dry fruits, delivered with care.",
+  applicationName: "NATURAL HONEY AND DRY FRUITS",
   keywords: [
-    "NATURAL HONEY",
+    "NATURAL HONEY AND DRY FRUITS",
     "Natural Honey",
     "Pure Honey",
     "Raw Honey",
     "Honey Products",
+    "Dry Fruits",
     "Honey",
     "Pakistan",
     "Online Store",
@@ -31,23 +32,23 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png", // optional (add in /public if you want)
   },
   openGraph: {
-    title: "NATURAL HONEY",
-    description: "Pure, natural honey delivered with care.",
+    title: "NATURAL HONEY AND DRY FRUITS",
+    description: "Pure honey and carefully selected dry fruits delivered with care.",
     type: "website",
-    siteName: "NATURAL HONEY",
+    siteName: "NATURAL HONEY AND DRY FRUITS",
     images: [
       {
         url: "/og.png", // optional (add in /public if you want)
         width: 1200,
         height: 630,
-        alt: "NATURAL HONEY",
+        alt: "NATURAL HONEY AND DRY FRUITS",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "NATURAL HONEY",
-    description: "Pure, natural honey delivered with care.",
+    title: "NATURAL HONEY AND DRY FRUITS",
+    description: "Pure honey and carefully selected dry fruits delivered with care.",
     images: ["/og.png"], // optional
   },
 };
@@ -85,3 +86,4 @@ export default function RootLayout({
     </html>
   );
 }
+

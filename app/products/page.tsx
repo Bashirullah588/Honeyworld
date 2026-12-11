@@ -71,7 +71,7 @@
 //                 All bags
 //               </h1>
 //               <p className="text-xs text-slate-600 sm:text-sm">
-//                 Explore NATURAL HONEY — premium everyday styles, trusted delivery,
+//                 Explore NATURAL HONEY AND DRY FRUITS — premium everyday styles, trusted delivery,
 //                 and easy checkout.
 //               </p>
 //             </div>
@@ -175,7 +175,7 @@ export default async function ProductsPage() {
                 All honey
               </h1>
               <p className="text-xs text-slate-600 sm:text-sm">
-                Explore NATURAL HONEY — pure honey, trusted delivery,
+                Explore NATURAL HONEY AND DRY FRUITS — pure honey, trusted delivery,
                 and easy checkout.
               </p>
             </div>
@@ -200,3 +200,4 @@ export default async function ProductsPage() {
     </main>
   );
 }
+

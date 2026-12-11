@@ -40,7 +40,7 @@ export async function GET(_req: Request, context: RouteContext) {
     y -= size + 6;
   };
 
-  draw("NATURAL HONEY — Order Invoice", 16, true);
+  draw("NATURAL HONEY AND DRY FRUITS — Order Invoice", 16, true);
   y -= 6;
 
   draw(`Order ID: ${order.id}`, 11, true);
@@ -82,3 +82,4 @@ export async function GET(_req: Request, context: RouteContext) {
     },
   });
 }
+

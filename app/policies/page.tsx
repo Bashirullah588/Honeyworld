@@ -3,9 +3,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Return & Exchange Policy | NATURAL HONEY",
+  title: "Return & Exchange Policy | NATURAL HONEY AND DRY FRUITS",
   description:
-    "NATURAL HONEY has no return or exchange policy listed at this time.",
+    "NATURAL HONEY AND DRY FRUITS has no return or exchange policy listed at this time.",
 };
 
 export default function PoliciesPage() {
@@ -20,3 +20,4 @@ export default function PoliciesPage() {
     </section>
   );
 }
+

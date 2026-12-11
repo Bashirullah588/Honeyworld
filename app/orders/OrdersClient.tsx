@@ -259,7 +259,7 @@ export function OrdersClient({
 
                           <div className="flex items-center justify-between gap-3">
                             <p className="text-[10px] text-slate-500">
-                              Your review helps other NATURAL HONEY customers.
+                              Your review helps other NATURAL HONEY AND DRY FRUITS customers.
                             </p>
 
                             <button
@@ -284,3 +284,4 @@ export function OrdersClient({
     </motion.div>
   );
 }
+
