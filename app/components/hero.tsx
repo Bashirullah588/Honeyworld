@@ -33,14 +33,14 @@ export function Hero() {
           </div>
         </div>
         <div className="store-hero-image mx-auto w-full max-w-[480px]">
-          <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-white shadow-lg sm:rounded-3xl">
+          <div className="relative aspect-square overflow-hidden rounded-2xl border border-white shadow-lg sm:rounded-3xl">
             <Image
-              src="/honey-dry-fruits.jpg"
+              src="/honey-hero.jpg"
               alt="Honey served with a selection of dry fruits"
               fill
               priority
               sizes="(min-width: 1024px) 40vw, (min-width: 640px) 70vw, 100vw"
-              className="object-contain"
+              className="object-cover"
             />
           </div>
         </div>

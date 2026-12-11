@@ -27,8 +27,8 @@ export const metadata: Metadata = {
   ],
   metadataBase: siteUrl(process.env.NEXT_PUBLIC_SITE_URL), // change to your real domain later
   icons: {
-    icon: "/honey-dry-fruits.jpg",
-    shortcut: "/honey-dry-fruits.jpg",
+    icon: "/honey-profile.png",
+    shortcut: "/honey-profile.png",
     apple: "/apple-touch-icon.png", // optional (add in /public if you want)
   },
   openGraph: {

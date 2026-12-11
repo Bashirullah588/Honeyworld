@@ -26,7 +26,7 @@ const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 const BRAND = {
   name: "NATURAL HONEY AND DRY FRUITS",
   tagline: "Pure honey • Naturally sweet",
-  logoSrc: "/honey-dry-fruits.jpg",
+  logoSrc: "/honey-profile.png",
 };
 
 export default function RegisterPage() {

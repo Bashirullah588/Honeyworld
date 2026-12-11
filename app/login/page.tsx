@@ -95,7 +95,7 @@ function LoginPageInner() {
               <div className="flex items-center gap-3">
                 <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
                   <Image
-                    src="/honey-dry-fruits.jpg"
+                    src="/honey-profile.png"
                     alt="NATURAL HONEY AND DRY FRUITS"
                     fill
                     className="object-contain p-2"
@@ -181,7 +181,7 @@ function LoginPageInner() {
                 <div className="flex items-center gap-3">
                   <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-slate-200 bg-white">
                     <Image
-                      src="/honey-dry-fruits.jpg"
+                      src="/honey-profile.png"
                       alt="NATURAL HONEY AND DRY FRUITS"
                       fill
                       className="object-contain p-2"

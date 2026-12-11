@@ -185,7 +185,7 @@ export function Navbar() {
         <Link href="/" className="flex min-w-0 items-center gap-2 sm:gap-3">
           <div className="relative h-9 w-9 shrink-0 sm:h-11 sm:w-11">
             <Image
-              src="/honey-dry-fruits.jpg"
+              src="/honey-profile.png"
               alt="NATURAL HONEY AND DRY FRUITS logo"
               fill
               className="object-contain transition-transform duration-300 group-hover:scale-105"
