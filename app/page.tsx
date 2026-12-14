@@ -78,13 +78,13 @@ export default async function HomePage() {
                   1 · Product selection
                 </p>
                 <h3 className="text-sm font-semibold text-slate-900">
-                  We hunt useful products
+                  Carefully selected
                 </h3>
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-600">
-              Our team picks small, practical items with good quality and price.
-              Only selected products are listed - not random bulk catalog spam.
+              Explore carefully selected honey and dry fruits, chosen for quality,
+              freshness, and everyday enjoyment.
             </p>
           </div>
 
@@ -126,9 +126,8 @@ export default async function HomePage() {
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-600">
-              We prepare your parcel, hand it over to the courier, and stay
-              available for any return or exchange discussion. Real people,
-              straightforward communication.
+              We prepare your parcel with care and keep you informed as your order
+              makes its way to you. Our team is available when you need help.
             </p>
           </div>
         </div>
