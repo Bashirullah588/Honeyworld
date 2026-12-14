@@ -18,7 +18,7 @@ import {
   FiLogOut,
 } from "react-icons/fi";
 import { MdAdminPanelSettings } from "react-icons/md";
-import { FaFacebook } from "react-icons/fa";
+import { FaFacebook, FaWhatsapp } from "react-icons/fa";
 import { readGuestCart } from "@/lib/guest-storage";
 import { storeConfig } from "@/lib/store-config";
 
@@ -235,6 +235,16 @@ export function Navbar() {
           >
             <FaFacebook className="h-4 w-4" />
             <span className="hidden sm:inline">Facebook</span>
+          </a>
+          <a
+            href={`https://wa.me/${storeConfig.whatsappCta}`}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Chat with us on WhatsApp"
+            className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-[#25D366] px-3 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#20bd5a] hover:shadow-md active:scale-[0.98] sm:px-4"
+          >
+            <FaWhatsapp className="h-4 w-4" />
+            <span className="hidden sm:inline">WhatsApp</span>
           </a>
           <Link href="/products" className="honey-nav-cta hidden 2xl:inline-flex">Buy Honey</Link>
           {/* ✅ MOBILE + DESKTOP: Cart always visible */}
