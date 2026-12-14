@@ -5,6 +5,7 @@ export const storeConfig = {
   email: "bashir1001000@gmail.com",
   phone: "03322990401",
   whatsapp: "923322990401",
+  whatsappCta: "923475878289",
   whatsappContacts: [
     { display: "03322990401", number: "923322990401" },
     { display: "03482998307", number: "923482998307" },
