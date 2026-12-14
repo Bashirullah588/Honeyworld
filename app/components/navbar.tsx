@@ -255,7 +255,7 @@ export function Navbar() {
           </Link>
 
           {/* ✅ MOBILE + DESKTOP: My Orders always visible */}
-          <Link href="/orders" aria-label="My orders" className={pillButton + " max-sm:w-11 max-sm:px-0"}>
+          <Link href="/orders" aria-label="My orders" className={pillButton + " max-sm:hidden max-sm:w-11 max-sm:px-0"}>
             <FiPackage className="h-4 w-4" />
             <span className="hidden sm:inline">My Orders</span>
 
@@ -330,6 +330,10 @@ export function Navbar() {
                   </Link>
                 );
               })}
+              <Link href="/orders" onClick={() => setMobileOpen(false)} className={navLinkClass(pathname.startsWith("/orders"))}>
+                <FiPackage className="h-4 w-4" />
+                <span>My orders</span>
+              </Link>
             </div>
 
             <div className="my-3 h-px w-full bg-slate-200" />
