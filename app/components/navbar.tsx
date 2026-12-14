@@ -59,7 +59,7 @@ export function Navbar() {
       }
     };
     const onResize = () => {
-      if (window.innerWidth >= 1280) setMobileOpen(false);
+      if (window.innerWidth >= 1536) setMobileOpen(false);
     };
     window.addEventListener("keydown", onKeyDown);
     window.addEventListener("resize", onResize);
@@ -110,7 +110,7 @@ export function Navbar() {
   const navLinkClass = (active: boolean) =>
     [
       "group relative inline-flex items-center gap-2 rounded-full px-3 py-2.5 text-sm font-medium transition-all",
-      "w-full justify-start xl:w-auto xl:justify-center",
+      "w-full justify-start 2xl:w-auto 2xl:justify-center",
       active
         ? "bg-amber-700 text-white shadow-sm"
         : "text-slate-700 hover:bg-amber-50 hover:text-amber-900",
@@ -205,7 +205,7 @@ export function Navbar() {
         </Link>
 
         {/* ✅ Desktop navigation appears when there is room for all actions */}
-        <nav className="hidden xl:flex items-center gap-1">
+        <nav className="hidden 2xl:flex items-center gap-1">
           {links.map((l) => {
             const active = l.match(pathname);
             const Icon = l.icon;
@@ -213,7 +213,7 @@ export function Navbar() {
               <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)} className={navLinkClass(active)}>
                 <span
                   className={
-                    "absolute -left-1 top-1/2 hidden h-2 w-2 -translate-y-1/2 rounded-full xl:block transition-all " +
+                    "absolute -left-1 top-1/2 hidden h-2 w-2 -translate-y-1/2 rounded-full 2xl:block transition-all " +
                     (active ? "bg-emerald-500" : "bg-transparent")
                   }
                 />
@@ -234,7 +234,7 @@ export function Navbar() {
             className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-[#1877F2] px-3 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166fe5] hover:shadow-md active:scale-[0.98] sm:px-4"
           >
             <FaFacebook className="h-4 w-4" />
-            <span className="hidden sm:inline">Facebook</span>
+            <span className="hidden 2xl:inline">Facebook</span>
           </a>
           <a
             href={`https://wa.me/${storeConfig.whatsappCta}`}
@@ -244,7 +244,7 @@ export function Navbar() {
             className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-[#25D366] px-3 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#20bd5a] hover:shadow-md active:scale-[0.98] sm:px-4"
           >
             <FaWhatsapp className="h-4 w-4" />
-            <span className="hidden sm:inline">WhatsApp</span>
+            <span className="hidden 2xl:inline">WhatsApp</span>
           </a>
           <Link href="/products" className="honey-nav-cta hidden 2xl:inline-flex">Buy Honey</Link>
           {/* ✅ MOBILE + DESKTOP: Cart always visible */}
@@ -265,7 +265,7 @@ export function Navbar() {
           {isAdmin && (
             <Link
               href="/admin"
-              className="hidden xl:inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-slate-900/20 bg-slate-900/5 px-3 py-2.5 text-sm font-bold text-slate-900 transition-all hover:bg-slate-900/10"
+              className="hidden 2xl:inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-slate-900/20 bg-slate-900/5 px-3 py-2.5 text-sm font-bold text-slate-900 transition-all hover:bg-slate-900/10"
             >
               <MdAdminPanelSettings className="h-4 w-4" />
               <span>Admin</span>
@@ -273,7 +273,7 @@ export function Navbar() {
           )}
 
           {/* ✅ DESKTOP ONLY: Auth buttons (Login/Register or Username/Logout) */}
-          <div className="hidden xl:flex items-center gap-2">
+          <div className="hidden 2xl:flex items-center gap-2">
             {status === "authenticated" ? (
               <>
                 <span className="hidden 2xl:inline-flex max-w-36 truncate items-center gap-2 rounded-full px-3 py-2 text-xs font-medium text-slate-500">
@@ -308,7 +308,7 @@ export function Navbar() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-navigation"
             onClick={() => setMobileOpen((v) => !v)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white/70 shadow-sm backdrop-blur transition-all hover:shadow-md active:scale-[0.98] xl:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white/70 shadow-sm backdrop-blur transition-all hover:shadow-md active:scale-[0.98] 2xl:hidden"
           >
             {mobileOpen ? <FiX className="h-5 w-5" /> : <FiMenu className="h-5 w-5" />}
           </button>
@@ -316,7 +316,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div id="mobile-navigation" ref={menuPanel} className="store-mobile-menu absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-slate-200 bg-white p-4 shadow-xl xl:hidden">
+        <div id="mobile-navigation" ref={menuPanel} className="store-mobile-menu absolute inset-x-0 top-full z-50 max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-slate-200 bg-white p-4 shadow-xl 2xl:hidden">
           <div className="mx-auto max-w-7xl sm:px-2 lg:px-4">
             {/* ✅ Links INSIDE mobile drawer */}
             <div className="store-mobile-links flex flex-col gap-1">
@@ -384,7 +384,7 @@ export function Navbar() {
         </div>
       )}
     </header>
-    {mobileOpen && <button type="button" aria-label="Close navigation" tabIndex={-1} onClick={() => setMobileOpen(false)} className="fixed inset-0 z-40 bg-slate-950/30 xl:hidden" />}
+    {mobileOpen && <button type="button" aria-label="Close navigation" tabIndex={-1} onClick={() => setMobileOpen(false)} className="fixed inset-0 z-40 bg-slate-950/30 2xl:hidden" />}
     </>
   );
 }
