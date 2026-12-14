@@ -415,3 +415,80 @@ footer {
   .store-hero-image { max-width: min(100%, 16rem, calc(100svh - 8rem)); }
 }
 
+
+/* Storefront finish: clear hierarchy, measured spacing, and compact mobile navigation. */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.store-header-row > div:last-child > a[aria-label="Visit our Facebook page"],
+.store-header-row > div:last-child > a[aria-label="Chat with us on WhatsApp"] {
+  border: 0;
+  box-shadow: 0 5px 14px rgb(57 35 31 / 13%);
+}
+
+.store-content .honey-product-card {
+  overflow: hidden;
+}
+
+.store-content .honey-product-card > a:first-child > div {
+  background: #f3e8dd;
+}
+
+.store-content .honey-product-card > div:last-child {
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.store-content .honey-product-card h2 {
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+footer .grid > div:first-child > p:first-child {
+  max-width: 28rem;
+  line-height: 1.3;
+}
+
+@media (max-width: 639px) {
+  .store-header-row {
+    gap: 0.25rem;
+  }
+
+  .store-header-row > div:last-child {
+    gap: 0.25rem;
+  }
+
+  .store-header-row > div:last-child > a[aria-label="Visit our Facebook page"],
+  .store-header-row > div:last-child > a[aria-label="Chat with us on WhatsApp"] {
+    width: 2.25rem;
+    min-width: 2.25rem;
+    height: 2.25rem;
+    min-height: 2.25rem;
+    padding: 0;
+  }
+
+  .store-hero-grid {
+    padding-top: 1.75rem;
+  }
+
+  .store-hero-title {
+    max-width: 12ch;
+    font-size: clamp(2.25rem, 10vw, 3.25rem);
+    line-height: 1.04;
+  }
+
+  .store-hero-description {
+    max-width: 30rem;
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  .store-hero-image {
+    max-width: min(100%, 22rem);
+  }
+}
