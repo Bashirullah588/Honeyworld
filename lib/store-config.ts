@@ -11,7 +11,7 @@ export const storeConfig = {
   ],
   paymentNumber: "03475878289",
   paymentTitle: "Your Store Owner",
-  facebook: "https://example.com/your-facebook",
+  facebook: "https://www.facebook.com/share/1J5kUoKdTM/",
   instagram: "https://example.com/your-instagram",
   tiktok: "https://example.com/your-tiktok",
 };
