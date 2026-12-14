@@ -2,11 +2,10 @@
 // components/footer.tsx
 import { storeConfig } from "@/lib/store-config";
 import Link from "next/link";
-import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
-import { FaTiktok } from "react-icons/fa6";
+import { FaFacebook, FaWhatsapp } from "react-icons/fa";
 
 // ✅ NATURAL HONEY AND DRY FRUITS contact (Pakistan)
-const WHATSAPP_NUMBER = storeConfig.whatsapp;
+const WHATSAPP_NUMBER = storeConfig.whatsappCta;
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
 
 const EMAIL = storeConfig.email;
@@ -14,8 +13,6 @@ const EMAIL_LINK = `mailto:${EMAIL}`;
 
 // ✅ Social links
 const FACEBOOK_LINK = storeConfig.facebook;
-const INSTAGRAM_LINK = storeConfig.instagram;
-const TIKTOK_LINK = storeConfig.tiktok;
 
 // (Optional) Your portfolio
 const PORTFOLIO_URL = "https://www.salmandeveloper.xyz/";
@@ -40,50 +37,15 @@ export function Footer() {
               and fast support across Pakistan.
             </p>
 
-            {/* Social */}
+            {/* Connect */}
             <div className="pt-2">
-              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-                Connect with us
-              </p>
-              <div className="mt-2 flex items-center gap-3">
-                <a
-                  href={FACEBOOK_LINK}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Visit our Facebook page"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
-                >
-                  <FaFacebook className="h-4 w-4" />
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Connect with us</p>
+              <div className="mt-3 flex flex-wrap items-center gap-2">
+                <a href={FACEBOOK_LINK} target="_blank" rel="noreferrer" aria-label="Visit our Facebook page" className="inline-flex min-h-10 items-center gap-2 rounded-full bg-[#1877F2] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166fe5] hover:shadow-md">
+                  <FaFacebook className="h-4 w-4" /> Facebook
                 </a>
-
-                <a
-                  href={INSTAGRAM_LINK}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Visit our Instagram profile"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
-                >
-                  <FaInstagram className="h-4 w-4" />
-                </a>
-
-                <a
-                  href={TIKTOK_LINK}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Visit our TikTok profile"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
-                >
-                  <FaTiktok className="h-4 w-4" />
-                </a>
-
-                <a
-                  href={WHATSAPP_LINK}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Chat with us on WhatsApp"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
-                >
-                  <FaWhatsapp className="h-4 w-4" />
+                <a href={WHATSAPP_LINK} target="_blank" rel="noreferrer" aria-label="Chat with us on WhatsApp" className="inline-flex min-h-10 items-center gap-2 rounded-full bg-[#25D366] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-[#20bd5a] hover:shadow-md">
+                  <FaWhatsapp className="h-4 w-4" /> WhatsApp
                 </a>
               </div>
             </div>
@@ -131,7 +93,6 @@ export function Footer() {
             <div className="col-span-2 min-w-0 space-y-2 break-words sm:col-span-1">
               <p className="font-semibold text-slate-900">Support</p>
               <ul className="space-y-1">
-                <li className="text-slate-600">Return & Exchange Policy: N/A</li>
                 {storeConfig.whatsappContacts.map((contact) => (
                   <li key={contact.number}>
                     <a
